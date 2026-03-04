@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.csv
+*.db
+*.sqlite
+.env
+
+airflow_logs/
+postgres_data/
+pgdata/
+logs/
+*.log
